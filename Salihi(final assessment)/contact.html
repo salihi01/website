@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - SneakerVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-brand">SneakerVerse</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="creator.html">Creator</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button id="dark-toggle" onclick="toggleDarkMode()">Dark Mode</button>
+  </nav>
+
+  <div class="page-content">
+    <h1>Contact Us</h1>
+    <p>Have a question, a sneaker suggestion, or just want to talk sneaker culture? Send us a message below.</p>
+
+    <div class="contact-form">
+      <form id="contactForm" onsubmit="return validateForm(event)" novalidate>
+        <label for="cname">Name</label>
+        <input type="text" id="cname" placeholder="Enter your full name" />
+
+        <label for="cemail">Email</label>
+        <input type="text" id="cemail" placeholder="Enter your email address" />
+
+        <label for="cphone">Phone Number</label>
+        <input type="text" id="cphone" placeholder="Enter your phone number" />
+
+        <label for="cbrand">Favorite Sneaker Brand</label>
+        <select id="cbrand">
+          <option>Nike</option>
+          <option>Adidas</option>
+          <option>Puma</option>
+          <option>New Balance</option>
+          <option>Other</option>
+        </select>
+
+        <label for="cmessage">Message</label>
+        <textarea id="cmessage" placeholder="Write your message here"></textarea>
+
+        <input type="submit" value="Send Message" />
+      </form>
+      <p id="form-error"></p>
+      <p id="form-success"></p>
+    </div>
+
+    <a href="index.html" class="btn">Back to Home</a>
+  </div>
+
+  <footer id="footer">
+    <p>SneakerVerse - The Culture of Sneakers</p>
+    <p class="footer-links">
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="creator.html">Creator</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>Copyright 2024 SneakerVerse.</p>
+  </footer>
+
+  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Top</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
